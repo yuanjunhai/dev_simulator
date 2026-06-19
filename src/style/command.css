@@ -1,0 +1,60 @@
+.stage-command {
+    background-color: rgb(51, 52, 52);
+}
+
+.stage-command li{
+    height: 3vh;
+    line-height: 3vh;
+}
+
+.stage-command li > span{
+    margin-left: 2vw;
+}
+
+.stage-command li > span:first-child{
+    margin-left: 0;
+}
+
+@keyframes rotateAnimation{
+    0%{
+        opacity: 0.2;
+        transform: translate(1vw) rotate(0deg);
+    }
+    30%{
+        opacity: 1;
+        transform: translate(1vw) rotate(180deg);
+    }
+    50%{
+        transform: translate(1vw, -1vh) rotate(180deg);
+    }
+    70%{
+        opacity: 1;   
+        transform: translate(1vw) rotate(180deg);
+    }
+    100%{
+        opacity: 0.2;
+        transform: translate(1vw) rotate(360deg);
+    }
+}
+
+.animation{
+    width: 3vh;
+    height: 3vh;
+    display: inline-block;
+    text-align: center;
+    animation: rotateAnimation 1s linear infinite;
+    animation-delay: 0.1ms;
+}
+
+.btn{
+    background-color: rgb(51, 52, 52);
+}
+
+.btn:active{
+    background-color: rgb(108, 108, 108);
+}
+
+
+
+
+

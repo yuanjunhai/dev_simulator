@@ -1,0 +1,10 @@
+.header {
+    height: 5vh;
+    position: relative;
+    padding-top: 1vh;
+}
+
+.header-title {
+    text-align: center;
+    line-height: 5vh;
+}
