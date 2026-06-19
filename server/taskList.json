@@ -1,0 +1,302 @@
+[
+    {
+        "taskName": "软件开发",
+        "taskDesc": "负责软件的开发，包括前端、后端、工具、Web端、移动端等。",
+        "skill": {
+            "frontend": {
+                "framework": 20,
+                "language": 15,
+                "debug": 40
+            },
+            "backend": {
+                "framework": 20,
+                "language": 15,
+                "debug": 40
+            },
+            "algorithm": 50,
+            "tool": 50,
+            "test": 60,
+            "design": 50
+        },
+        "attribute": {
+            "code": 60,
+            "algorithm": 50,
+            "design": 50,
+            "lowLevel": 40,
+            "review": 60,
+            "thinking": 60
+        },
+        "passingScore": 560,
+        "timeMultiplier": 1.0
+    },
+    {
+        "taskName": "后端开发",
+        "taskDesc": "负责软件后端的开发，包括数据库设计、API接口实现等。",
+        "skill": {
+            "frontend": {
+                "framework": 10,
+                "language": 8,
+                "debug": 25
+            },
+            "backend": {
+                "framework": 30,
+                "language": 20,
+                "debug": 50
+            },
+            "algorithm": 55,
+            "tool": 45,
+            "test": 70,
+            "design": 45
+        },
+        "attribute": {
+            "code": 65,
+            "algorithm": 55,
+            "design": 45,
+            "lowLevel": 50,
+            "review": 65,
+            "thinking": 60
+        },
+        "passingScore": 580,
+        "timeMultiplier": 1.2
+    },
+    {
+        "taskName": "工具开发",
+        "taskDesc": "负责软件工具的开发，包括脚本编写、插件开发等。",
+        "skill": {
+            "frontend": {
+                "framework": 10,
+                "language": 10,
+                "debug": 20
+            },
+            "backend": {
+                "framework": 10,
+                "language": 10,
+                "debug": 20
+            },
+            "algorithm": 40,
+            "tool": 70,
+            "test": 40,
+            "design": 35
+        },
+        "attribute": {
+            "code": 70,
+            "algorithm": 40,
+            "design": 35,
+            "lowLevel": 45,
+            "review": 50,
+            "thinking": 50
+        },
+        "passingScore": 480,
+        "timeMultiplier": 0.8
+    },
+    {
+        "taskName": "Web开发",
+        "taskDesc": "负责软件Web端的开发，包括前端页面设计、后端接口实现等。",
+        "skill": {
+            "frontend": {
+                "framework": 35,
+                "language": 20,
+                "debug": 45
+            },
+            "backend": {
+                "framework": 15,
+                "language": 10,
+                "debug": 30
+            },
+            "algorithm": 45,
+            "tool": 45,
+            "test": 55,
+            "design": 55
+        },
+        "attribute": {
+            "code": 60,
+            "algorithm": 45,
+            "design": 55,
+            "lowLevel": 40,
+            "review": 60,
+            "thinking": 55
+        },
+        "passingScore": 560,
+        "timeMultiplier": 1.0
+    },
+    {
+        "taskName": "移动开发",
+        "taskDesc": "负责软件移动端的开发，包括应用设计、功能实现等。",
+        "skill": {
+            "frontend": {
+                "framework": 30,
+                "language": 18,
+                "debug": 40
+            },
+            "backend": {
+                "framework": 12,
+                "language": 10,
+                "debug": 25
+            },
+            "algorithm": 45,
+            "tool": 45,
+            "test": 55,
+            "design": 55
+        },
+        "attribute": {
+            "code": 60,
+            "algorithm": 45,
+            "design": 55,
+            "lowLevel": 55,
+            "review": 55,
+            "thinking": 55
+        },
+        "passingScore": 540,
+        "timeMultiplier": 1.0
+    },
+    {
+        "taskName": "多平台开发",
+        "taskDesc": "负责软件在多个平台上的开发，包括PC端、移动端、Web端等。",
+        "skill": {
+            "frontend": {
+                "framework": 40,
+                "language": 25,
+                "debug": 60
+            },
+            "backend": {
+                "framework": 35,
+                "language": 20,
+                "debug": 55
+            },
+            "algorithm": 75,
+            "tool": 70,
+            "test": 75,
+            "design": 70
+        },
+        "attribute": {
+            "code": 75,
+            "algorithm": 75,
+            "design": 70,
+            "lowLevel": 65,
+            "review": 75,
+            "thinking": 70
+        },
+        "passingScore": 740,
+        "timeMultiplier": 2.0
+    },
+    {
+        "taskName": "游戏开发",
+        "taskDesc": "负责游戏的开发，包括游戏设计、游戏引擎实现、游戏逻辑编写等。",
+        "skill": {
+            "frontend": {
+                "framework": 30,
+                "language": 20,
+                "debug": 50
+            },
+            "backend": {
+                "framework": 25,
+                "language": 18,
+                "debug": 45
+            },
+            "algorithm": 80,
+            "tool": 60,
+            "test": 65,
+            "design": 80
+        },
+        "attribute": {
+            "code": 70,
+            "algorithm": 80,
+            "design": 80,
+            "lowLevel": 70,
+            "review": 65,
+            "thinking": 75
+        },
+        "passingScore": 720,
+        "timeMultiplier": 2.5
+    },
+    {
+        "taskName": "系统开发",
+        "taskDesc": "负责软件系统的开发，包括系统架构、数据库设计、接口实现等。",
+        "skill": {
+            "frontend": {
+                "framework": 12,
+                "language": 10,
+                "debug": 25
+            },
+            "backend": {
+                "framework": 40,
+                "language": 25,
+                "debug": 60
+            },
+            "algorithm": 75,
+            "tool": 60,
+            "test": 80,
+            "design": 80
+        },
+        "attribute": {
+            "code": 75,
+            "algorithm": 75,
+            "design": 80,
+            "lowLevel": 75,
+            "review": 80,
+            "thinking": 75
+        },
+        "passingScore": 740,
+        "timeMultiplier": 2.2
+    },
+    {
+        "taskName": "嵌入式开发",
+        "taskDesc": "负责嵌入式系统的开发，包括硬件设计、软件开发、接口实现等。",
+        "skill": {
+            "frontend": {
+                "framework": 8,
+                "language": 8,
+                "debug": 20
+            },
+            "backend": {
+                "framework": 15,
+                "language": 12,
+                "debug": 25
+            },
+            "algorithm": 65,
+            "tool": 70,
+            "test": 65,
+            "design": 55
+        },
+        "attribute": {
+            "code": 65,
+            "algorithm": 65,
+            "design": 55,
+            "lowLevel": 90,
+            "review": 65,
+            "thinking": 60
+        },
+        "passingScore": 620,
+        "timeMultiplier": 1.8
+    },
+    {
+        "taskName": "AI开发",
+        "taskDesc": "负责人工智能系统的开发，包括模型训练、算法实现、接口设计等。",
+        "skill": {
+            "frontend": {
+                "framework": 10,
+                "language": 8,
+                "debug": 20
+            },
+            "backend": {
+                "framework": 18,
+                "language": 12,
+                "debug": 25
+            },
+            "algorithm": 95,
+            "tool": 85,
+            "test": 60,
+            "design": 55
+        },
+        "attribute": {
+            "code": 60,
+            "algorithm": 95,
+            "design": 55,
+            "lowLevel": 55,
+            "review": 65,
+            "thinking": 90
+        },
+        "passingScore": 680,
+        "timeMultiplier": 3.0
+    }
+]

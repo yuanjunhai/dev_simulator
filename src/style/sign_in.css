@@ -1,0 +1,62 @@
+.sign-in-app {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+#sign-in {
+    width: 400px;
+    height: 250px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgb(177, 192, 231);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    border-radius: 20px;
+}
+
+.login-title {
+    height: 40px;
+    font-size: 24px;
+    text-align: center;
+    line-height: 40px;
+    border-bottom: 1px solid rgba(240, 241, 243, 0.2);
+}
+
+.login-username>input,
+.login-password>input {
+    width: 300px;
+    height: 30px;
+    border: 1px solid rgb(136, 162, 187);
+    padding: 0 20px;
+    outline: none;
+    display: block;
+    margin: 0 auto;
+    background-color: aliceblue;
+    border-radius: 10px;
+    box-shadow: 0 0 5px rgba(90, 108, 124, 0.5);
+}
+
+.login-button {
+    height: 40px;
+    margin-bottom: 20px;
+    padding: 0 26px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.login-button>button {
+    width: 100px;
+    background-color: rgba(255, 255, 255);
+    box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.2);
+    border-radius: 5px;
+    border: none;
+}
+
+.login-button>button:active {
+    background-color: rgb(239, 237, 237);
+}

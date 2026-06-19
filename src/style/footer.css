@@ -1,0 +1,7 @@
+.footer {
+    height: 5vh;
+    text-align: center;
+    line-height: 5vh;
+    background-color: rgb(51, 52, 52);
+    z-index: 1;
+}
