@@ -1,0 +1,86 @@
+[
+    {
+        "name": "熔炉",
+        "desc": "一款集成编译、构建与调试的终端开发工具链。",
+        "type": "CLI",
+        "gold": 300,
+        "skill": {
+            "frontend": {
+                "framework": 0,
+                "language": 0,
+                "debug": 0
+            },
+            "backend": {
+                "framework": 0,
+                "language": 0,
+                "debug": 0
+            },
+            "algorithm": 60,
+            "tool": 80,
+            "test": 40,
+            "design": 20
+        },
+        "attribute": {
+            "code": 60,
+            "algorithm": 50,
+            "design": 20,
+            "lowLevel": 40,
+            "review": 30,
+            "thinking": 50
+        }
+    },
+    {
+        "name": "鉴微",
+        "desc": "命令行性能剖析与代码分析工具，帮助开发者定位瓶颈与优化代码。",
+        "type": "CLI",
+        "gold": 200,
+        "skill": {
+            "frontend": {
+                "framework": 0,
+                "language": 0,
+                "debug": 0
+            },
+            "backend": {
+                "framework": 0,
+                "language": 0,
+                "debug": 0
+            },
+            "algorithm": 70,
+            "tool": 60,
+            "test": 50,
+            "design": 10
+        },
+        "attribute": {
+            "code": 40,
+            "algorithm": 70,
+            "design": 10,
+            "lowLevel": 60,
+            "review": 60,
+            "thinking": 70
+        }
+    },
+    {
+        "name": "云台",
+        "desc": "云端协作与代码托管平台，方便团队共享代码与版本管理。",
+        "type": "hub",
+        "gold": 600
+    },
+    {
+        "name": "汇流",
+        "desc": "开源组件市场与包管理器，提供丰富的第三方库与框架。",
+        "type": "hub",
+        "gold": 500
+    },
+    {
+        "name": "慧羽",
+        "desc": "智能代码补全与提示插件，提升编码效率。",
+        "type": "插件",
+        "gold": 0
+    },
+    {
+        "name": "端砚",
+        "desc": "代码格式化与质量检测插件，自动优化代码风格与规范。",
+        "type": "插件",
+        "gold": 100
+    }
+]
